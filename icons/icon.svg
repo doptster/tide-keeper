@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="sea" cx="50%" cy="55%" r="70%">
+      <stop offset="0" stop-color="#1c5482"/><stop offset="1" stop-color="#0b1a33"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffe48a" stop-opacity="0.9"/><stop offset="1" stop-color="#ffe48a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#sea)"/>
+  <polygon points="256,170 512,90 512,250" fill="#ffecaa" opacity="0.25"/>
+  <circle cx="256" cy="320" r="150" fill="none" stroke="#eaf8ff" stroke-width="22" stroke-dasharray="160 76" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="256" cy="330" r="92" fill="#e8d29a"/>
+  <circle cx="248" cy="322" r="66" fill="#5f9e5a"/>
+  <circle cx="256" cy="170" r="70" fill="url(#glow)"/>
+  <polygon points="226,350 286,350 274,190 238,190" fill="#f4f1ea"/>
+  <polygon points="229,320 283,320 280,290 232,290" fill="#d9463b"/>
+  <polygon points="234,262 278,262 276,234 236,234" fill="#d9463b"/>
+  <rect x="236" y="160" width="40" height="28" fill="#ffe48a"/>
+  <polygon points="228,160 284,160 256,128" fill="#33302c"/>
+</svg>

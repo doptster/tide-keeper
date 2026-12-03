@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1a33" />
+  <meta name="description" content="Tide Keeper: guard the lighthouse island from the storm. Swipe to raise sea walls." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Tide Keeper</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game" aria-label="Tide Keeper game"></canvas>
+
+  <div id="hud" class="hidden">
+    <div class="hud-left">
+      <div id="score">0</div>
+      <div id="combo"></div>
+    </div>
+    <div class="hud-right">
+      <div id="hearts"></div>
+      <button id="pauseBtn" class="icon-btn" aria-label="Pause">❚❚</button>
+    </div>
+  </div>
+
+  <div id="menu" class="overlay">
+    <div class="panel">
+      <img class="logo" src="icons/icon.svg" alt="" width="84" height="84" />
+      <h1>Tide Keeper</h1>
+      <p class="tag">Hold back the storm. Keep the light alive.</p>
+      <button id="playBtn" class="btn primary">Play</button>
+      <button id="dailyBtn" class="btn">Daily Storm <span id="dailyDate"></span></button>
+      <div class="bests">
+        <div>Best <b id="bestScore">0</b></div>
+        <div>Today <b id="bestDaily">–</b></div>
+      </div>
+      <details class="howto">
+        <summary>How to play</summary>
+        <ul>
+          <li><b>Swipe</b> (or tap a side) toward an incoming wave to raise a sea wall there.</li>
+          <li>Raise it <b>just before impact</b> for a PERFECT block.</li>
+          <li><b>Tap</b> storm wisps to zap them before they reach the island.</li>
+          <li>Blocks charge the lighthouse. When it glows, <b>tap the lighthouse</b> to fire the beam.</li>
+          <li>Desktop: arrow keys / WASD, space for beam.</li>
+        </ul>
+      </details>
+      <button id="muteBtn" class="link-btn">Sound: on</button>
+    </div>
+  </div>
+
+  <div id="pause" class="overlay hidden">
+    <div class="panel">
+      <h2>Paused</h2>
+      <button id="resumeBtn" class="btn primary">Resume</button>
+      <button id="quitBtn" class="btn">Quit to menu</button>
+    </div>
+  </div>
+
+  <div id="over" class="overlay hidden">
+    <div class="panel">
+      <h2>The light went out</h2>
+      <div class="final" id="finalScore">0</div>
+      <div id="newBest" class="badge hidden">New best!</div>
+      <div class="stats" id="stats"></div>
+      <button id="retryBtn" class="btn primary">Play again</button>
+      <button id="shareBtn" class="btn">Share</button>
+      <button id="menuBtn" class="link-btn">Menu</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
