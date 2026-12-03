@@ -1,12 +1,13 @@
 // Tiny synthesized sound effects: no audio files to download.
 let ctx = null;
 let master = null;
-let muted = localStorage.getItem("tk.muted") === "1";
+let muted = false;
+try { muted = localStorage.getItem("tk.muted") === "1"; } catch { /* storage blocked */ }
 
 export function isMuted() { return muted; }
 export function setMuted(m) {
   muted = m;
-  localStorage.setItem("tk.muted", m ? "1" : "0");
+  try { localStorage.setItem("tk.muted", m ? "1" : "0"); } catch { /* storage blocked */ }
   if (master) master.gain.value = m ? 0 : 0.5;
 }
 
